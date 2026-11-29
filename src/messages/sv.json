@@ -55,9 +55,8 @@
   "contact": {
     "kicker": "Kontakt",
     "title": "Hör av dig",
-    "lede": "För projekt, samarbeten eller ett samtal om mjukvara.",
-    "emailLabel": "E-post",
-    "note": "Några rader om vad du arbetar med räcker för att börja."
+    "lede": "För professionella frågor, kommentarer eller jobbmöjligheter är det just nu bäst att höra av sig på LinkedIn som första kontakt.",
+    "linkedinLabel": "LinkedIn"
   },
   "footer": {
     "built": "Engelska och svenska"

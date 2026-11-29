@@ -126,6 +126,30 @@ export default async function AboutPage({
 
       <section className="mt-16 border-t border-line pt-10">
         <h2 className="font-mono text-[11px] tracking-[0.22em] uppercase">
+          {about.experienceLabel}
+        </h2>
+        <ol className="mt-10 max-w-xl">
+          {about.experience.map((role, index) => (
+            <li key={`${role.title}-${role.company}`} className="flex gap-6">
+              <span className="flex w-3 shrink-0 flex-col items-center">
+                <span className="mt-2 size-2.5 shrink-0 rounded-full bg-foreground" />
+                {index < about.experience.length - 1 ? (
+                  <span className="mt-2 w-px flex-1 bg-line" />
+                ) : null}
+              </span>
+              <p className="pb-10 leading-snug last:pb-0">
+                <span className="font-serif text-2xl tracking-tight">
+                  {role.title}
+                </span>
+                <span className="mt-1 block text-sm text-muted">{role.company}</span>
+              </p>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <section className="mt-16 border-t border-line pt-10">
+        <h2 className="font-mono text-[11px] tracking-[0.22em] uppercase">
           {about.leadershipLabel}
         </h2>
         <ul className="mt-6 max-w-3xl">

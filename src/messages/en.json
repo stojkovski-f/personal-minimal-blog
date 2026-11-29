@@ -35,7 +35,7 @@
   "blog": {
     "kicker": "Writing",
     "title": "Notes",
-    "lede": "Short essays on building software and the decisions that are easy to live with.",
+    "lede": "Short essays on building software and navigating challenges for teams and organizations.",
     "readMore": "Read more",
     "back": "All writing"
   },
@@ -55,9 +55,8 @@
   "contact": {
     "kicker": "Contact",
     "title": "Get in touch",
-    "lede": "For projects, collaborations, or a conversation about software.",
-    "emailLabel": "Email",
-    "note": "A few lines about what you are working on is enough to start."
+    "lede": "For any professional questions, comments or job opportunities, currently the best first point of contact is to reach out on LinkedIn.",
+    "linkedinLabel": "LinkedIn"
   },
   "footer": {
     "built": "English and Swedish"

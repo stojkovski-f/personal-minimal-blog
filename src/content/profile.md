@@ -74,7 +74,7 @@ Independently built two recent web projects using AI-assisted development tools:
 - React Landing Page (https://react-personal-landing-page.vercel.app/): the first project built in 2026. A React.js draft on Vercel, made to try easy deployment and AI coding assistant agents, with custom CSS for a brutalist layout.
 - Bostadsklok (https://www.bostadsklok.se): a bilingual Next.js educational site for first-time home buyers in Sweden, with a mortgage calculator, hosted on Vercel. The writing is educational and is not financial advice.
 
-Field notes and Northline on this portfolio are sample case studies, not projects Filip has shipped.
+This portfolio website is a Next.js evolution of the React Landing Page: a cleaner, minimal design, with a blog for professional writing, a projects section for current work and lessons learned, and an AI-powered Ask me box on the About page. It is meant to keep changing as content and features are added.
 
 ## Skillset
 

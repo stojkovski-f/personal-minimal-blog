@@ -49,9 +49,29 @@ export default async function PostPage({
         lede={post.summary[locale]}
       />
       <div className="mt-12 max-w-2xl space-y-6 text-lg leading-relaxed">
-        {post.body[locale].map((paragraph) => (
-          <p key={paragraph}>{paragraph}</p>
-        ))}
+        {post.body[locale].map((block, index) => {
+          if (block.type === "h2") {
+            return (
+              <h2
+                key={`${block.type}-${index}`}
+                className="pt-4 font-serif text-2xl tracking-tight sm:text-3xl"
+              >
+                {block.text}
+              </h2>
+            );
+          }
+          if (block.type === "h3") {
+            return (
+              <h3
+                key={`${block.type}-${index}`}
+                className="pt-2 font-serif text-xl tracking-tight sm:text-2xl"
+              >
+                {block.text}
+              </h3>
+            );
+          }
+          return <p key={`${block.type}-${index}`}>{block.text}</p>;
+        })}
       </div>
       <Link
         href="/blog"

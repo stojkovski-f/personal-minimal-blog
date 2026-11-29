@@ -29,15 +29,16 @@ export default async function ContactPage({
       <PageHeader kicker={t("kicker")} title={t("title")} lede={t("lede")} />
       <div className="mt-14 border-t border-line pt-8">
         <p className="font-mono text-[11px] tracking-[0.22em] text-muted uppercase">
-          {t("emailLabel")}
+          {t("linkedinLabel")}
         </p>
         <a
-          href={`mailto:${site.email}`}
-          className="mt-3 inline-block font-serif text-3xl tracking-tight underline decoration-line underline-offset-8 sm:text-5xl"
+          href={site.linkedin}
+          target="_blank"
+          rel="noreferrer"
+          className="mt-3 inline-block max-w-full font-serif text-3xl tracking-tight break-words underline decoration-line underline-offset-8 sm:text-5xl"
         >
-          {site.email}
+          linkedin.com/in/dev-filip-stojkovski
         </a>
-        <p className="mt-8 max-w-md text-muted">{t("note")}</p>
       </div>
     </div>
   );

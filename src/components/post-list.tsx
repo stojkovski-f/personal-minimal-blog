@@ -1,4 +1,4 @@
-import type { Post } from "@/content/posts";
+import { postExcerpt, type Post } from "@/content/posts";
 import { Link } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/routing";
 import { formatDate } from "@/lib/locale";
@@ -34,7 +34,7 @@ export function PostList({
               </Link>
             </h3>
             <p className="mt-4 text-lg leading-relaxed">
-              {post.body[locale][0]}
+              {postExcerpt(post, locale)}
             </p>
             <Link
               href={`/blog/${post.slug}`}

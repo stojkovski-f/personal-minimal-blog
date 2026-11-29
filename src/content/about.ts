@@ -15,6 +15,8 @@ type AboutCopy = {
   skills: string[];
   otherLabel: string;
   other: string[];
+  experienceLabel: string;
+  experience: { title: string; company: string }[];
   leadershipLabel: string;
   leadership: string[];
   certsLabel: string;
@@ -148,6 +150,19 @@ const copy: Record<Locale, AboutCopy> = {
     skills: shared.skills,
     otherLabel: "Also",
     other: shared.other,
+    experienceLabel: "Experience",
+    experience: [
+      { title: "Engineering Lead", company: "Snusbolaget" },
+      { title: "Senior Full Stack Developer", company: "Lybe" },
+      { title: "Senior Backend Developer", company: "Vaimo" },
+      { title: "Backend Developer", company: "Improove" },
+      { title: "Full Stack Developer", company: "Ecomwise" },
+      { title: "Game Developer", company: "X3M Labs" },
+      {
+        title: "BSc in Information Technology",
+        company: "UIST “St. Paul The Apostle”",
+      },
+    ],
     leadershipLabel: "Technical leadership",
     leadership: [
       "Part of the product owners team, influencing product decisions",
@@ -199,6 +214,19 @@ const copy: Record<Locale, AboutCopy> = {
     skills: shared.skills,
     otherLabel: "Även",
     other: shared.other,
+    experienceLabel: "Erfarenhet",
+    experience: [
+      { title: "Teknisk ledare", company: "Snusbolaget" },
+      { title: "Senior fullstackutvecklare", company: "Lybe" },
+      { title: "Senior backendutvecklare", company: "Vaimo" },
+      { title: "Backendutvecklare", company: "Improove" },
+      { title: "Fullstackutvecklare", company: "Ecomwise" },
+      { title: "Spelutvecklare", company: "X3M Labs" },
+      {
+        title: "Kandidatexamen i informationsteknik",
+        company: "UIST “St. Paul The Apostle”",
+      },
+    ],
     leadershipLabel: "Tekniskt ledarskap",
     leadership: [
       "Del av produktägarteamet, med inflytande över produktbeslut",

@@ -59,42 +59,28 @@ export const projects: Project[] = [
     },
   },
   {
-    slug: "field-notes",
-    year: "2024",
+    slug: "this-website",
+    year: "2026",
     title: {
-      en: "Field notes",
-      sv: "Fältanteckningar",
+      en: "This website",
+      sv: "Den här webbplatsen",
     },
     summary: {
-      en: "A writing app for drafts that stay on the device until you decide otherwise.",
-      sv: "En skrivapp för utkast som stannar på enheten tills du väljer något annat.",
+      en: "A cleaner Next.js version of the React Landing Page, with a blog, projects, and an Ask me box.",
+      sv: "En renare Next.js-version av React Landing Page, med blogg, projekt och en Fråga mig-ruta.",
     },
     body: {
       en: [
-        "Notes are kept local, so a draft does not leave the machine unless you choose to move it.",
+        "This site is an evolved version of what started as the React Landing Page for my personal website. I decided on a cleaner, more minimal look, and on sections the first draft did not have.",
+        "The blog is a platform where I can publish my thinking on different professional topics. The projects section is where I share what I am currently working on, or lessons I learned from my projects.",
+        "The AI-powered Ask me feature on the About page is new too. It answers questions about my work in ordinary language.",
+        "I built this version with Next.js so it is more SEO friendly than a plain React app. This project will keep evolving as I add content and projects, and features may change as well. If this description already feels outdated, that is your friendly nudge to update it.",
       ],
       sv: [
-        "Anteckningarna ligger lokalt, så ett utkast lämnar inte datorn förrän du själv väljer att flytta det.",
-      ],
-    },
-  },
-  {
-    slug: "northline",
-    year: "2024",
-    title: {
-      en: "Northline",
-      sv: "Northline",
-    },
-    summary: {
-      en: "A transit timetable rebuilt around the connections people actually wait for.",
-      sv: "En tidtabell ombyggd kring de byten människor faktiskt väntar på.",
-    },
-    body: {
-      en: [
-        "The view is organised by the next change, not by a long list of every departure.",
-      ],
-      sv: [
-        "Vyn är ordnad efter nästa byte, inte efter en lång lista med varje avgång.",
+        "Den här sidan är en vidareutveckling av det som började som React Landing Page för min personliga webbplats. Jag valde ett renare och mer avskalat uttryck, och sektioner som det första utkastet inte hade.",
+        "Bloggen är en plats där jag kan publicera mina tankar om olika professionella ämnen. Projektdelen är där jag delar det jag arbetar med just nu, eller lärdomar från mina projekt.",
+        "Den AI-drivna funktionen Fråga mig på Om-sidan är också ny. Den svarar på frågor om mitt arbete på vanligt språk.",
+        "Jag byggde den här versionen med Next.js så att den är mer sökmotorvänlig än en ren React-app. Projektet kommer att fortsätta utvecklas när jag lägger till innehåll och projekt, och funktioner kan också ändras. Om den här beskrivningen redan känns inaktuell är det en vänlig påminnelse om att uppdatera den.",
       ],
     },
   },
