@@ -35,7 +35,7 @@
   "blog": {
     "kicker": "Writing",
     "title": "Notes",
-    "lede": "Short essays on building software and navigating challenges for teams and organizations.",
+    "lede": "Short articles on building software, my own personal learnings and navigating challenges for teams and organizations.",
     "readMore": "Read more",
     "back": "All writing"
   },
@@ -55,7 +55,7 @@
   "contact": {
     "kicker": "Contact",
     "title": "Get in touch",
-    "lede": "For any professional questions, comments or job opportunities, currently the best first point of contact is to reach out on LinkedIn.",
+    "lede": "For any professional questions or discussing job opportunities, reach out on LinkedIn.",
     "linkedinLabel": "LinkedIn"
   },
   "footer": {

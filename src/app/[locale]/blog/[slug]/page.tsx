@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { PageHeader } from "@/components/page-header";
-import { getPost, posts } from "@/content/posts";
+import { getPost, getPosts } from "@/content/posts";
 import { Link } from "@/i18n/navigation";
 import { assertLocale, formatDate } from "@/lib/locale";
 
 export function generateStaticParams() {
-  return posts.map((post) => ({ slug: post.slug }));
+  return getPosts().map((post) => ({ slug: post.slug }));
 }
 
 export async function generateMetadata({
@@ -68,6 +68,16 @@ export default async function PostPage({
               >
                 {block.text}
               </h3>
+            );
+          }
+          if (block.type === "quote") {
+            return (
+              <blockquote
+                key={`${block.type}-${index}`}
+                className="font-serif text-2xl leading-snug tracking-tight text-muted italic sm:text-3xl"
+              >
+                “{block.text}”
+              </blockquote>
             );
           }
           return <p key={`${block.type}-${index}`}>{block.text}</p>;
