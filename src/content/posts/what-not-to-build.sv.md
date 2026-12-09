@@ -1,7 +1,7 @@
 ---
 date: 2026-11-25
 title: "Hur ska utvecklingsteam bestämma vad de inte ska bygga?"
-summary: "Varför prioritering, alternativkostnad och att veta när man ska säga nej är viktiga ingenjörsfärdigheter."
+summary: "Varför prioritering, alternativkostnad och att veta när man ska säga nej är avgörande färdigheter i utvecklingsarbete."
 ---
 
 I mjukvaruutveckling är det sällan brist på idéer. Produktintressenter har funktionsönskemål, kunder har förväntningar, och utvecklare ser ständigt möjligheter till förbättringar.
@@ -12,33 +12,37 @@ Ett av de viktigaste uppdragen för ett effektivt utvecklingsteam är inte bara 
 
 I min erfarenhet av att arbeta med många olika team betyder mer levererad mjukvara inte nödvändigtvis bättre resultat.
 
-Ibland är det bästa tekniska beslutet att göra mindre.
+Det kan kännas kontraintuitivt, men ibland är det bättre valet att inte bygga den där nya, glänsande funktionen.
 
 ## 1. Tänk på alternativkostnaden
 
-Utvecklingskapaciteten är begränsad. Tid som läggs på en funktion är tid som inte kan läggas på något annat.
+I sig kan en ny funktion, eller att köpa ett nytt plugin, ha tydliga fördelar. Men sammanhanget är oerhört viktigt.
 
-En till synes liten funktion kan ta flera dagar att bygga, testa och driftsätta. Under den tiden kunde teamet ha förbättrat prestanda, minskat teknisk skuld eller automatiserat en återkommande affärsprocess.
+När man bestämmer sig för att sätta igång med implementationen är funktionens omedelbara värde bara en del av bilden. Det finns många dolda kostnader att ta hänsyn till.
 
-Frågan bör inte bara vara hur svårt något är att bygga, utan om det är det mest värdefulla teamet kan arbeta med.
+Vad gör vi inte framsteg med för att leverera den här nya funktionen?
 
-Att gå från att mäta produktivitet i avslutade ärenden till att mäta faktiskt affärsvärde är ett viktigt steg mot bättre prioritering.
+Hjälper den här funktionen oss att leverera värde till våra kunder?
+
+Tar den här funktionen på något sätt bort värde för andra intressenter eller kunder?
+
+Skapar det här en belastning för oss i framtiden?
+
+De här frågorna ska förstås inte bli en ursäkt för att vara passiv och inte experimentera. De visar bara att det inte är ett beslut man ska ta lättvindigt att lägga något på leveransplanen.
+
+En annan dold kostnad som ledningen lätt missar är kontextbyten. Om utvecklingsteamet är mitt uppe i något krävs det ofta extra tid för att ta upp det igen senare. Tittar man på det ärendet isolerat i efterhand kan man undra varför produktiviteten så mystiskt sjönk.
+
+Att flytta en utvecklare till en ny uppgift kan utifrån se ut som ett enkelt beslut om resursfördelning, men om andra utvecklare är beroende av det arbete hen gör kan hela projektet bromsas.
+
+Med det sagt är teamets agilitet, på en marknad som är mer dynamisk än någonsin, en av de viktigaste tillgångarna ett team kan ha. Och våra vanliga arbetssätt bör göra oss så förberedda som möjligt på att reagera på förändring.
+
+Ändå betyder det inte att vi borde hoppa på något nytt bara för att vi kan.
 
 ## 2. Förstå problemet innan lösningen byggs
 
 Funktionsönskemål kommer ofta som föreslagna lösningar snarare än tydligt formulerade problem.
 
-En intressent kan be om en ny dashboard, en integration eller en administrativ funktion. Men innan implementationen diskuteras är det värt att fråga:
-
-Vilket problem försöker vi lösa?
-
-Vem upplever problemet?
-
-Vad händer om vi inte gör något?
-
-Kan befintlig funktionalitet lösa det på ett annat sätt?
-
-Ibland kan en enklare justering av arbetsflödet, en konfigurationsändring eller en automatisering ge samma resultat med betydligt mindre insats.
+En intressent kan be om en ny dashboard, en integration eller en administrativ funktion. I många fall, om de kan sin produkt väl, visar sig den begärda lösningen faktiskt vara den mest lämpliga. Men vi bör ändå vara noga med att förstå varför de föredrar just den lösningen. Det händer ofta att vi inte tar oss an det underliggande problemet på bästa sätt med den föreslagna tekniska implementationen. Ibland finns det till och med en mycket liknande befintlig funktion som löser uppgiften tillräckligt bra, och då kan vi spara många utvecklingstimmar.
 
 Utvecklingsteam skapar mer värde när de samarbetar med verksamhet och produkt för att lösa rätt problem, i stället för att bara implementera begärda lösningar.
 
@@ -62,17 +66,7 @@ Implementationskostnad: Hur mycket tid och komplexitet tillför det?
 
 Att förstå de avvägningarna hjälper team att besluta utifrån värde, snarare än teknisk entusiasm eller den högljuddaste beställningen från en intressent.
 
-## 4. Räkna med komplexitetens långsiktiga kostnad
-
-Varje ny funktion har en underhållskostnad. Den behöver testas, övervakas och uppdateras. Den kan införa beroenden, arkitekturella begränsningar eller fler specialfall.
-
-Det är särskilt viktigt i komplexa e-handelsmiljöer, där även små ändringar kan påverka integrationer, produktdata, kassan och tredjepartstjänster.
-
-Innan ännu en komponent eller integration införs: kan den befintliga arkitekturen redan bära kravet?
-
-Bra ingenjörsarbete handlar inte om den mest sofistikerade lösningen. Det handlar om rätt mängd komplexitet för att lösa problemet.
-
-## 5. Lär dig ifrågasätta antaganden
+## 4. Lär dig ifrågasätta antaganden
 
 Inte varje funktionsönskemål motsvarar ett utbrett behov.
 
@@ -82,9 +76,9 @@ Börja litet när det går. Testa idén med en begränsad implementation, eller 
 
 Det minskar risken att lägga veckor på något som till slut ger litet värde.
 
-## 6. Att säga nej är en del av tekniskt ledarskap
+## 5. Att säga nej är en del av tekniskt ledarskap
 
-Technical leads och engineering managers behöver hjälpa team att förstå prioriteringar, kommunicera avvägningar och skydda tid för att underhålla och förbättra befintliga system.
+Tekniska ledare och engineering managers behöver hjälpa team att förstå prioriteringar, kommunicera avvägningar och skydda tid för att underhålla och förbättra befintliga system.
 
 Att säga nej ska inte bli ett hinder för samarbete. Det ska komma med en motivering och, helst, ett alternativ.
 
@@ -106,12 +100,6 @@ Förmågan att prioritera, ifrågasätta antaganden och känna igen onödig komp
 
 För tekniska ledare betyder det att förstå det större affärssammanhanget. För produktteam betyder det att fokusera på problem i stället för att samla på funktionsönskemål. Och för utvecklare betyder det att inse att mer kod inte nödvändigtvis är det bästa bidraget.
 
-I slutändan är en av de mest värdefulla frågorna ett utvecklingsteam kan ställa inte:
+Om jag ska koka ner det till en enda slutsats.
 
-Vad ska vi bygga härnäst?
-
-Utan snarare:
-
-Vilket är det mest värdefulla problemet vi kan lösa härnäst, och vad ska vi medvetet välja att inte bygga på vägen?
-
-Ibland är mindre verkligen mer.
+> Bygg färre funktioner, leverera mer värde.
