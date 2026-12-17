@@ -13,25 +13,25 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    slug: "personal-landing-page",
+    slug: "dreamdo",
     year: "2026",
-    url: "https://react-personal-landing-page.vercel.app/",
+    url: "https://www.dreamdo.today",
     title: {
-      en: "React Landing Page",
-      sv: "React Landing Page",
+      en: "Dreamdo",
+      sv: "Dreamdo",
     },
     summary: {
-      en: "A React.js landing page deployed on Vercel, exploring brutalist CSS and AI-assisted development.",
-      sv: "En landningssida i React.js, publicerad på Vercel, som utforskar brutalistisk CSS och AI-assisterad utveckling.",
+      en: "An early-beta demo of a personal productivity app.",
+      sv: "En demo av en app för personlig produktivitet, i tidig beta.",
     },
     body: {
       en: [
-        "I wanted to find a simple way to deploy a personal website while experimenting with AI coding assistants, so I chose Vercel and built an initial version using React.js.",
-        "The main focus was custom CSS and a brutalist visual direction. Rather than smoothing everything into a polished template, brutalist design exposes the underlying structure, typography, and raw contrasts. It emerged partly as a reaction to the growing sameness of web design.",
+        "I started Dreamdo because I wanted a tool that fits how I actually work on personal projects. It is still early, and I am treating it as a place to try ideas rather than as a finished product.",
+        "You can manage projects, tasks, and milestones, and see at a glance how the work is moving. Productivity psychology is embedded in the design: progress stays visible, and small moments of positive reinforcement are built in, so the motivation comes from using the app itself.",
       ],
       sv: [
-        "Jag ville hitta ett enkelt sätt att publicera en personlig webbplats samtidigt som jag experimenterade med AI-kodassistenter, så jag valde Vercel och byggde en första version i React.js.",
-        "Huvudfokus var egen CSS och ett brutalistiskt visuellt uttryck. I stället för att slipa allt till en polerad mall blottar brutalistisk design den underliggande strukturen, typografin och de råa kontrasterna. Den växte delvis fram som en reaktion mot att webbdesign börjat se alltmer likadan ut.",
+        "Jag började bygga Dreamdo för att jag ville ha ett verktyg som passar hur jag faktiskt arbetar med egna projekt. Det är fortfarande tidigt, och jag använder det som en plats att prova idéer på, inte som en färdig produkt.",
+        "Man kan hantera projekt, uppgifter och milstolpar och se med en blick hur arbetet rör sig framåt. Produktivitetspsykologi sitter i designen: framstegen är synliga, och små stunder av positiv förstärkning är inbyggda, så motivationen kommer av att använda appen.",
       ],
     },
   },
@@ -83,6 +83,29 @@ export const projects: Project[] = [
         "Bloggen är en plats där jag kan publicera mina tankar om olika professionella ämnen. Projektdelen är där jag delar det jag arbetar med just nu, eller lärdomar från mina projekt.",
         "Den AI-drivna funktionen Fråga mig på Om-sidan är också ny. Den svarar på frågor om mitt arbete på vanligt språk.",
         "Jag byggde den här versionen med Next.js så att den är mer sökmotorvänlig än en ren React-app. Projektet kommer att fortsätta utvecklas när jag lägger till innehåll och projekt, och funktioner kan också ändras. Om den här beskrivningen redan känns inaktuell, ge mig gärna en vänlig puff att uppdatera den :)",
+      ],
+    },
+  },
+  {
+    slug: "personal-landing-page",
+    year: "2026",
+    url: "https://react-personal-landing-page.vercel.app/",
+    title: {
+      en: "React Landing Page",
+      sv: "React Landing Page",
+    },
+    summary: {
+      en: "A React.js landing page deployed on Vercel, exploring brutalist CSS and AI-assisted development.",
+      sv: "En landningssida i React.js, publicerad på Vercel, som utforskar brutalistisk CSS och AI-assisterad utveckling.",
+    },
+    body: {
+      en: [
+        "I wanted to find a simple way to deploy a personal website while experimenting with AI coding assistants, so I chose Vercel and built an initial version using React.js.",
+        "The main focus was custom CSS and a brutalist visual direction. Rather than smoothing everything into a polished template, brutalist design exposes the underlying structure, typography, and raw contrasts. It emerged partly as a reaction to the growing sameness of web design.",
+      ],
+      sv: [
+        "Jag ville hitta ett enkelt sätt att publicera en personlig webbplats samtidigt som jag experimenterade med AI-kodassistenter, så jag valde Vercel och byggde en första version i React.js.",
+        "Huvudfokus var egen CSS och ett brutalistiskt visuellt uttryck. I stället för att slipa allt till en polerad mall blottar brutalistisk design den underliggande strukturen, typografin och de råa kontrasterna. Den växte delvis fram som en reaktion mot att webbdesign börjat se alltmer likadan ut.",
       ],
     },
   },

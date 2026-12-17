@@ -52,7 +52,11 @@ export default async function HomePage({
             <h2 className="mb-4 font-mono text-[11px] tracking-[0.22em] uppercase">
               {t("workLabel")}
             </h2>
-            <WorkList items={projects} locale={locale} variant="compact" />
+            <WorkList
+              items={projects.slice(0, 3)}
+              locale={locale}
+              variant="compact"
+            />
             <Link
               href="/portfolio"
               className="mt-4 inline-flex min-h-11 items-center text-sm underline decoration-line underline-offset-4"
