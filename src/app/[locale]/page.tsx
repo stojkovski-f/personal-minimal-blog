@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { PostList } from "@/components/post-list";
 import { WorkList } from "@/components/work-list";
@@ -5,6 +6,18 @@ import { getPosts } from "@/content/posts";
 import { projects } from "@/content/work";
 import { Link } from "@/i18n/navigation";
 import { assertLocale } from "@/lib/locale";
+import { pageMetadata } from "@/lib/page-metadata";
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const locale = assertLocale((await params).locale);
+  const t = await getTranslations({ locale, namespace: "meta" });
+
+  return pageMetadata(locale, "/", { description: t("description") });
+}
 
 export default async function HomePage({
   params,

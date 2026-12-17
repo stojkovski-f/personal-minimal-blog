@@ -7,6 +7,7 @@ import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { site } from "@/content/site";
 import { routing } from "@/i18n/routing";
+import { getSiteUrl } from "@/lib/site-url";
 import "../globals.css";
 
 const geistSans = Geist({
@@ -38,11 +39,19 @@ export async function generateMetadata({
   const t = await getTranslations({ locale, namespace: "meta" });
 
   return {
+    metadataBase: new URL(getSiteUrl()),
     title: {
       default: t("title"),
       template: `%s — ${site.name}`,
     },
     description: t("description"),
+    authors: [{ name: site.name, url: getSiteUrl() }],
+    robots: { index: true, follow: true },
+    openGraph: {
+      siteName: site.name,
+      images: [{ url: "/filip-stojkovski.jpg", alt: site.name }],
+    },
+    twitter: { card: "summary" },
   };
 }
 
@@ -61,6 +70,23 @@ export default async function LocaleLayout({
 
   setRequestLocale(locale);
   const t = await getTranslations("nav");
+  const structuredData = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        name: site.name,
+        url: getSiteUrl(),
+        inLanguage: ["en", "sv"],
+      },
+      {
+        "@type": "Person",
+        name: site.name,
+        url: getSiteUrl(),
+        sameAs: [site.linkedin],
+      },
+    ],
+  };
 
   return (
     <html
@@ -68,6 +94,10 @@ export default async function LocaleLayout({
       className={`${geistSans.variable} ${geistMono.variable} ${newsreader.variable} h-full antialiased`}
     >
       <body className="flex min-h-full flex-col bg-background font-sans text-foreground">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+        />
         <NextIntlClientProvider>
           <a
             href="#content"

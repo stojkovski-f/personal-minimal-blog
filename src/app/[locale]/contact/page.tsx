@@ -3,16 +3,20 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { PageHeader } from "@/components/page-header";
 import { site } from "@/content/site";
 import { assertLocale } from "@/lib/locale";
+import { pageMetadata } from "@/lib/page-metadata";
 
 export async function generateMetadata({
   params,
 }: {
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
-  const { locale } = await params;
+  const locale = assertLocale((await params).locale);
   const t = await getTranslations({ locale, namespace: "contact" });
 
-  return { title: t("title") };
+  return pageMetadata(locale, "/contact", {
+    title: t("title"),
+    description: t("lede"),
+  });
 }
 
 export default async function ContactPage({

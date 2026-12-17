@@ -4,16 +4,20 @@ import { PageHeader } from "@/components/page-header";
 import { PostList } from "@/components/post-list";
 import { getPosts } from "@/content/posts";
 import { assertLocale } from "@/lib/locale";
+import { pageMetadata } from "@/lib/page-metadata";
 
 export async function generateMetadata({
   params,
 }: {
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
-  const { locale } = await params;
+  const locale = assertLocale((await params).locale);
   const t = await getTranslations({ locale, namespace: "blog" });
 
-  return { title: t("title") };
+  return pageMetadata(locale, "/blog", {
+    title: t("title"),
+    description: t("lede"),
+  });
 }
 
 export default async function BlogPage({

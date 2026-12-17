@@ -4,16 +4,20 @@ import { PageHeader } from "@/components/page-header";
 import { WorkList } from "@/components/work-list";
 import { projects } from "@/content/work";
 import { assertLocale } from "@/lib/locale";
+import { pageMetadata } from "@/lib/page-metadata";
 
 export async function generateMetadata({
   params,
 }: {
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
-  const { locale } = await params;
+  const locale = assertLocale((await params).locale);
   const t = await getTranslations({ locale, namespace: "portfolio" });
 
-  return { title: t("title") };
+  return pageMetadata(locale, "/portfolio", {
+    title: t("title"),
+    description: t("lede"),
+  });
 }
 
 export default async function PortfolioPage({

@@ -5,6 +5,7 @@ import { PageHeader } from "@/components/page-header";
 import { getProject, projects } from "@/content/work";
 import { Link } from "@/i18n/navigation";
 import { assertLocale } from "@/lib/locale";
+import { pageMetadata } from "@/lib/page-metadata";
 
 export function generateStaticParams() {
   return projects.map((project) => ({ slug: project.slug }));
@@ -17,12 +18,16 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale, slug } = await params;
   const project = getProject(slug);
+  const safeLocale = assertLocale(locale);
 
   if (!project) {
     return {};
   }
 
-  return { title: project.title[assertLocale(locale)] };
+  return pageMetadata(safeLocale, `/portfolio/${slug}`, {
+    title: project.title[safeLocale],
+    description: project.summary[safeLocale],
+  });
 }
 
 export default async function ProjectPage({

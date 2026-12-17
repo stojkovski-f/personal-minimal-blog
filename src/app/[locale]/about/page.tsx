@@ -7,6 +7,7 @@ import { getAbout, voices } from "@/content/about";
 import { site } from "@/content/site";
 import { Link } from "@/i18n/navigation";
 import { assertLocale } from "@/lib/locale";
+import { pageMetadata } from "@/lib/page-metadata";
 
 export async function generateMetadata({
   params,
@@ -14,8 +15,12 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const locale = assertLocale((await params).locale);
+  const about = getAbout(locale);
 
-  return { title: getAbout(locale).title };
+  return pageMetadata(locale, "/about", {
+    title: about.title,
+    description: about.lede,
+  });
 }
 
 export default async function AboutPage({

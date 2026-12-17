@@ -5,6 +5,7 @@ import { PageHeader } from "@/components/page-header";
 import { getPost, getPosts } from "@/content/posts";
 import { Link } from "@/i18n/navigation";
 import { assertLocale, formatDate } from "@/lib/locale";
+import { pageMetadata } from "@/lib/page-metadata";
 
 export function generateStaticParams() {
   return getPosts().map((post) => ({ slug: post.slug }));
@@ -17,12 +18,17 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale, slug } = await params;
   const post = getPost(slug);
+  const safeLocale = assertLocale(locale);
 
   if (!post) {
     return {};
   }
 
-  return { title: post.title[assertLocale(locale)] };
+  return pageMetadata(safeLocale, `/blog/${slug}`, {
+    title: post.title[safeLocale],
+    description: post.summary[safeLocale],
+    publishedTime: post.date,
+  });
 }
 
 export default async function PostPage({
