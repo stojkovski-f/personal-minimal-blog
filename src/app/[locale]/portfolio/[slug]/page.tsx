@@ -69,6 +69,16 @@ export default async function ProjectPage({
             {t("visit")}
           </a>
         ) : null}
+        {project.github ? (
+          <a
+            href={project.github}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex min-h-11 items-center border-b border-foreground"
+          >
+            {t("github")}
+          </a>
+        ) : null}
         <Link
           href="/portfolio"
           className="inline-flex min-h-11 items-center border-b border-foreground"

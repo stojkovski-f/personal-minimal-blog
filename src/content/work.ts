@@ -6,6 +6,7 @@ export type Project = {
   slug: string;
   year: string;
   url?: string;
+  github?: string;
   title: Localized;
   summary: Localized;
   body: Record<Locale, string[]>;
@@ -16,6 +17,7 @@ export const projects: Project[] = [
     slug: "dreamdo",
     year: "2026",
     url: "https://www.dreamdo.today",
+    github: "https://github.com/stojkovski-f/dreamdo",
     title: {
       en: "Dreamdo",
       sv: "Dreamdo",
@@ -39,6 +41,7 @@ export const projects: Project[] = [
     slug: "bostadsklok",
     year: "2026",
     url: "https://www.bostadsklok.se",
+    github: "https://github.com/stojkovski-f/nextjs-blog",
     title: {
       en: "Bostadsklok",
       sv: "Bostadsklok",
@@ -63,6 +66,7 @@ export const projects: Project[] = [
   {
     slug: "this-website",
     year: "2026",
+    github: "https://github.com/stojkovski-f/personal-minimal-blog",
     title: {
       en: "This website",
       sv: "Den här webbplatsen",
@@ -90,6 +94,7 @@ export const projects: Project[] = [
     slug: "personal-landing-page",
     year: "2026",
     url: "https://react-personal-landing-page.vercel.app/",
+    github: "https://github.com/stojkovski-f/react-portfolio",
     title: {
       en: "React Landing Page",
       sv: "React Landing Page",
